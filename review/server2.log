@@ -1,0 +1,1160 @@
+127.0.0.1 - - [05/Dec/2026 23:57:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:17] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /book.svg HTTP/1.1" 304 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:19] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:20] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:21] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:22] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:23] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:32] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 64275)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:33] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:34] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:35] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:36] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:37] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:38] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:39] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:40] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:40] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:40] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:47] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 53037)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:48] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:49] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:50] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:57:51] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:02] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:03] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:04] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:05] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:06] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:07] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:08] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:08] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:08] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:08] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:08] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:16] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 62380)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:17] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:18] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:18] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:18] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:18] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:18] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:19] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:20] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:21] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:22] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:23] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:31] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61821)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:32] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:33] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [05/Dec/2026 23:58:34] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:53] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:55] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:56] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:57] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:58] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:21:59] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 61845)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /frames.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a0.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a2.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a1.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a3.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a4.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a5.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a6.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a7.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a8.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a9.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a10.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a11.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a12.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a13.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:06] "GET /media/a14.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a15.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a16.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a17.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a18.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a19.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a20.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a21.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:07] "GET /media/a22.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a23.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a24.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a25.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a26.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a27.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a28.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a29.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a30.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a31.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a32.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a33.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a34.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:08] "GET /media/a35.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a36.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a37.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a38.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a39.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a40.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a41.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a42.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a43.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a44.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a45.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a46.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a47.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a48.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a49.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a50.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a51.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:09] "GET /media/a52.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a53.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a54.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a55.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a56.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a57.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a58.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a59.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a60.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a61.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a62.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a63.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a64.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a65.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a66.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a67.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a68.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:10] "GET /media/a69.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:11] "GET /media/a70.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:11] "GET /media/a71.bin HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 59248)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w4.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w5.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w6.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w7.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w8.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w9.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w10.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w11.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w12.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w13.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:18] "GET /media/w14.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w15.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w16.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w17.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w18.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w19.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w21.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w22.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w20.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w23.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w24.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:19] "GET /media/w25.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w26.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w27.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w28.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w29.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w30.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w31.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w32.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w33.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w34.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w35.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w36.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w37.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w38.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:20] "GET /media/w39.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w40.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w41.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w42.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w43.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w44.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w45.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w46.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w47.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w48.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w49.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w50.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w51.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w52.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w53.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w54.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:21] "GET /media/w55.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w56.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w57.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w58.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w59.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w60.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w61.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w62.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w63.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w64.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w65.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w66.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w67.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w68.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w69.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:22] "GET /media/w70.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:23] "GET /media/w71.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 55987)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/still0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /tour.css HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /italic.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /serif.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /book.svg HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /tour.js HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/still1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /sans.woff2 HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/still2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/still3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w0.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w2.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w1.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w3.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w4.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w5.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w6.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w7.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w8.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w9.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w10.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w11.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w12.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w13.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w14.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w15.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:30] "GET /media/w16.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w17.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w18.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w19.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w20.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w21.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w22.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w23.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w24.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w25.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w26.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w27.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:31] "GET /media/w28.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w29.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w30.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w31.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w32.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w33.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w34.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w35.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w36.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w37.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w38.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w39.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w40.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w41.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w42.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w43.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w44.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w45.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:32] "GET /media/w46.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w47.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w48.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w49.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w50.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w51.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w52.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w53.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w54.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w55.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w56.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w57.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w58.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w59.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w60.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:33] "GET /media/w61.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w62.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w63.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w64.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w65.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w66.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w67.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w68.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w69.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w70.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:34] "GET /media/w71.webp HTTP/1.1" 200 -
+127.0.0.1 - - [06/Dec/2026 00:22:41] "GET /media/film.mp4 HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 65158)
+Traceback (most recent call last):
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 1326, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 676, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 440, in handle
+    self.handle_one_request()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 428, in handle_one_request
+    method()
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 683, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\http\server.py", line 882, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1205-35-0_26.1205.35.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
