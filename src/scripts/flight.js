@@ -7,8 +7,17 @@ import {
   medianLampStart,
   medianLampSpacing,
   medianLampCount,
+  edgeLampStart,
+  edgeLampSpacing,
+  edgeLampCount,
 } from "./highway.js";
 import { gateX, gateZ } from "./gate.js";
+import {
+  brandDistanceGlsl,
+  brandFloat,
+  brandFloatBob,
+  brandHaloExtent,
+} from "./brand-float.js";
 import { loadCarMeshes, uploadCarMeshes } from "./traffic-models.js";
 
 var e = [
@@ -51,7 +60,9 @@ in vec2 leafOffset;
 in vec4 traffic;
 uniform vec3 eye, right, up, ahead;
 uniform vec2 lens;
-uniform float offsetY, progress;
+uniform float offsetY, progress, night;
+uniform vec3 floatOffset;
+uniform mat3 floatTurn;
 out float elmPitch;
 out vec3 base, point, coord, shadowUV;
 vec3 lightProjection(vec3 p) {
@@ -100,7 +111,21 @@ void main(){
     float fall=clamp((progress-4.6)*7.,0.,1.);
     point+=vec3(t*5.49,t*1.1+7.9*t*(1.-t)-fall*(2.+.8*fall),-3.*t);
   }
+  if(style.x==25. || style.x==27.){
+#ifdef SHADOW
+    gl_Position=vec4(0.,0.,2.,1.);
+    return;
+#endif
+    vec3 center=vec3(${brandFloat.x}.,${brandFloat.y}.,${brandFloat.z}.);
+    point=center+floatTurn*(point-center)+floatOffset;
+  }
   shadowUV=lightProjection(point);
+#ifndef SHADOW
+  if(style.x==23. && night>.5){
+    gl_Position=vec4(0.,0.,2.,1.);
+    return;
+  }
+#endif
 #ifdef SHADOW
   gl_Position=vec4(shadowUV,1.);
 #else
@@ -122,8 +147,8 @@ vec4 sampleElm(vec2 uv){
   o = `
 in vec3 base, point, coord, shadowUV;
 ${a}
-uniform sampler2D brush, atlas, foliage;
-uniform float night;
+uniform sampler2D brush, atlas, foliage, signs;
+uniform float night, progress;
 uniform highp sampler2DShadow shadows;
 uniform vec3 eye;
 out vec4 pixel;
@@ -146,10 +171,10 @@ vec3 sportsFlood(float cx, float cz, float extentX, float extentZ, vec2 footprin
 vec3 campusLights(){
   vec3 light=vec3(0.);
   for(int side=-1; side<=1; side+=2){
-    float x=-475.+float(side)*6.;
-    x+=clamp(floor((point.x-x)/30.+.5),0.,27.)*30.;
+    float x=${edgeLampStart}.+float(side)*6.;
+    x+=clamp(floor((point.x-x)/${edgeLampSpacing}.+.5),0.,${edgeLampCount - 1}.)*${edgeLampSpacing}.;
     float z=roadCenter(x)+float(side)*9.77;
-    light+=vec3(.70,.49,.27)*pool(vec3(x,0.,z),vec2(9.,7.));
+    light+=vec3(.86,.62,.36)*pool(vec3(x,0.,z),vec2(10.,8.));
     light+=vec3(1.04,.69,.35)*pool(vec3(${gateX}.+float(side)*5.95,1.4,${gateZ}.+.74),vec2(2.85,3.4));
   }
   if(point.z>${mainFacadeLights.z - 0.35} && abs(point.x)<43. && point.z<77.){
@@ -160,14 +185,14 @@ vec3 campusLights(){
     float left=(point.x+${mainFacadeLights.offset})/spread;
     float right=(point.x-${mainFacadeLights.offset})/spread;
     float beams=(exp(-left*left)+exp(-right*right))*sweep;
-    light+=vec3(1.04,.94,.78)*beams/(1.+.25*beams)*exp(-max(point.y,0.)*.27);
+    light+=vec3(1.5,1.34,1.08)*beams/(1.+.2*beams)*exp(-max(point.y,0.)*.2);
   }
   if(abs(point.x)<49. && abs(point.z)<11. && point.y>14.){
     float rim=exp(-abs(abs(point.z)-9.55)*1.5-abs(point.y-17.38)*1.5);
     light+=vec3(.46,.31,.14)*rim;
   }
   float medianX=${medianLampStart}.+clamp(round((point.x-(${medianLampStart}.))/${medianLampSpacing}.),0.,${medianLampCount - 1}.)*${medianLampSpacing}.;
-  light+=vec3(.63,.58,.45)*pool(vec3(medianX,0.,roadCenter(medianX)),vec2(10.,7.7));
+  light+=vec3(.78,.71,.55)*pool(vec3(medianX,0.,roadCenter(medianX)),vec2(11.,8.5));
   if(abs(point.x-(${gateX}.))<16. && abs(point.z-${gateZ}.)<15.){
     light+=vec3(.67,.45,.25)*pool(vec3(${gateX}.,2.2,${gateZ}.+.4),vec2(5.8,2.55));
     light+=vec3(.31,.24,.14)*pool(vec3(${gateX}.,0.,${gateZ}.+4.2),vec2(6.2,4.1));
@@ -175,19 +200,41 @@ vec3 campusLights(){
   ${Object.values(campusLamp)
     .map(
       ({ start, end, spacing, z }) =>
-        `light+=vec3(.63,.48,.31)*pathLights(${start}.,${end}.,${spacing}.,${z}.);`,
+        `light+=vec3(.85,.64,.4)*pathLights(${start}.,${end}.,${spacing}.,${z}.);`,
     )
     .join("\n")}
+  // The glowing logo throws a soft blue light on the courtyard below.
+  light+=vec3(.24,.44,.95)*pool(vec3(${brandFloat.x}.,0.,${brandFloat.z}.),vec2(12.,9.))*.3;
   float facadeX=clamp(round(point.x/12.),-3.,3.)*12.;
-  light+=vec3(.35,.48,.71)*pool(vec3(facadeX,5.,12.6),vec2(6.5,4.));
+  light+=vec3(.5,.62,.86)*pool(vec3(facadeX,5.,12.6),vec2(7.5,4.6));
+  if(abs(point.x)<48.5 && point.z>7.9 && point.z<16.5 && point.y>.05 && point.y<17.5){
+    float bay=.72+.28*cos(point.x*.5236);
+    light+=vec3(.78,.58,.34)*bay*exp(-point.y*.075)*smoothstep(16.5,9.,point.z);
+  }
   if(point.z < -59. && point.z > -170. && point.x > -12. && point.x < 121.){
     light+=sportsFlood(${sportsLights.court.x}.,${sportsLights.court.z}.,${sportsLights.court.xOffset}.,${sportsLights.court.zOffset}.,vec2(13.,10.),1.12);
     light+=sportsFlood(${sportsLights.field.x}.,${sportsLights.field.z}.,${sportsLights.field.xOffset},${sportsLights.field.zOffset}.,vec2(14.,20.),.86);
   }
   return light;
 }
+${brandDistanceGlsl}
 void main(){
   int kind=int(coord.x+.5);
+  if(kind==${brandFloat.haloKind}){
+    // Neon halo round the logo, added on top of the scene. Each layer glows
+    // in its own colour; a wider blue haze sits under all of them.
+    vec2 q=coord.yz*100.;
+    vec3 d3=max(logoDistances(q),0.);
+    float near=min(d3.x,min(d3.y,d3.z));
+    vec3 glow=vec3(.34,.52,.9)*(exp(-near/3.)*.16+exp(-near/10.)*.06);
+    float border=min(min(q.x-(${brandHaloExtent[0]}.),${brandHaloExtent[1]}.-q.x),
+      min(q.y-(${brandHaloExtent[0]}.),${brandHaloExtent[1]}.-q.y));
+    glow*=smoothstep(0.,24.,border);
+    float far=distance(point,eye);
+    float fade=exp(-far*.00018-max(far-215.,0.)*.00157);
+    pixel=vec4(glow*night*fade,1.);
+    return;
+  }
   vec3 c=base;
   vec2 p=point.xz+point.y*vec2(.56,.85);
   float grain=texture(brush,p*.071).r-.5;
@@ -239,10 +286,11 @@ void main(){
     float laneDistance=abs(abs(point.z-roadCenter(point.x))-5.2);
     float wheel=smoothstep(.09,1.55,abs(laneDistance-.88));
     c*=1.+grain*.14+wear*.35+wheel*.11;
-  }else if(kind==16)c=texture(atlas,vec2(coord.y, .225+coord.z*.025)).rgb;
+  }else if(kind==16)c=texture(signs,coord.yz).rgb;
+  else if(kind==25){}
   else c*=1.+grain*.055;
   vec3 sampleAt=shadowUV*.5+.5;
-  if(all(lessThan(abs(shadowUV.xy),vec2(.998)))){
+  if(kind!=25 && all(lessThan(abs(shadowUV.xy),vec2(.998)))){
     sampleAt.z-=.0025+min(.0025,fwidth(sampleAt.z));
     float sun=texture(shadows,sampleAt);
     sun+=texture(shadows,sampleAt+vec3(.00072,.0006,0.));
@@ -250,7 +298,7 @@ void main(){
     sun+=texture(shadows,sampleAt+vec3(-.00012,-.00079,0.));
     vec3 ambient=c*vec3(.53,.59,.66)+vec3(.012,.019,.022);
     if(kind==11 || kind==17)ambient=c*vec3(.61,.66,.65);
-    c=mix(ambient,c*vec3(1.025,1.01,.965),sun*.25);
+    c=mix(ambient,c*vec3(1.025,1.01,.965),mix(sun*.25,1.,night));
   }
   float dist=distance(point,eye);
   float mist=1.-exp(-dist*.00018-max(dist-215.,0.)*.00157);
@@ -267,9 +315,21 @@ void main(){
     if(kind==21)dark=vec3(.79,.9,1.);
     if(kind==22)dark=vec3(1.,.82,.60);
     if(kind==18)dark=vec3(1.,.86,.62);
+    if(kind==16)dark=max(dark,c*.62);
+    if(kind==25){
+      // Backlit sign, kept subtle: the brand colours lit softly from within,
+      // with a fine light line along each edge.
+      vec3 d3=logoDistances(coord.yz*100.);
+      float edge=min(abs(d3.x),min(abs(d3.y),abs(d3.z)));
+      vec3 body=base*.78+vec3(.03,.05,.09);
+      body+=vec3(.62,.76,.95)*exp(-edge/.55)*.32;
+      dark=body;
+    }
     if(kind==13){
-      float windowOn=step(.64,fract(sin(dot(floor(point.xz*.43)+floor(point.y/3.45),vec2(12.99,78.23)))*43758.54));
-      dark+=windowOn*vec3(.43,.27,.12)*smoothstep(.03,.2,coord.z);
+      float roll=fract(sin(dot(floor(point.xz*.43)+floor(point.y/3.45),vec2(12.99,78.23)))*43758.54);
+      float windowOn=step(.42,roll);
+      vec3 tint=mix(vec3(1.,.72,.38),vec3(.86,.9,.98),step(.83,roll));
+      dark+=(windowOn*tint*(.85+.3*roll)+vec3(.07,.075,.09))*smoothstep(.03,.2,coord.z);
     }
     c=mix(c,dark,night);
   }
@@ -346,6 +406,33 @@ function l() {
     e
   );
 }
+async function loadImage(src) {
+  const image = new Image();
+  image.src = src;
+  await image.decode();
+  return image;
+}
+
+// The UEM logo for the portico pediment, on white.
+async function signTexture() {
+  const canvas = document.createElement(`canvas`);
+  canvas.width = 1024;
+  canvas.height = 512;
+  const g = canvas.getContext(`2d`);
+  const logo = await loadImage(`media/uem-logo.webp`);
+  g.fillStyle = `#fff`;
+  g.fillRect(0, 0, 1024, 512);
+  const fit = Math.min(960 / logo.width, 470 / logo.height);
+  g.drawImage(
+    logo,
+    512 - (logo.width * fit) / 2,
+    256 - (logo.height * fit) / 2,
+    logo.width * fit,
+    logo.height * fit,
+  );
+  return canvas;
+}
+
 async function u(e) {
   let r = e.getContext(`webgl2`, { alpha: !1, antialias: !0 });
   if (!r) throw Error(`WebGL unavailable`);
@@ -426,15 +513,22 @@ precision highp float;
     g(`sky.webp`, 1),
     g(`foliage.webp`, 4),
     g(`elm.webp`, 5),
+    signTexture().then((canvas) => h(6, canvas)),
   ]);
   h(2, l());
   for (let { handle: e, uniforms: t } of [d, p, f]) {
     if (!r.getProgramParameter(e, r.LINK_STATUS))
       throw Error(r.getProgramInfoLog(e));
     (r.useProgram(e),
-      [`brush`, `panorama`, `atlas`, `shadows`, `foliage`, `elms`].forEach(
-        (t, n) => r.uniform1i(r.getUniformLocation(e, t), n),
-      ));
+      [
+        `brush`,
+        `panorama`,
+        `atlas`,
+        `shadows`,
+        `foliage`,
+        `elms`,
+        `signs`,
+      ].forEach((t, n) => r.uniform1i(r.getUniformLocation(e, t), n)));
     for (let n of [
       `eye`,
       `right`,
@@ -444,6 +538,8 @@ precision highp float;
       `offsetY`,
       `progress`,
       `night`,
+      `floatOffset`,
+      `floatTurn`,
     ])
       t[n] = r.getUniformLocation(e, n);
   }
@@ -451,7 +547,8 @@ precision highp float;
   r.bindVertexArray(sceneVao);
   r.vertexAttrib4f(4, 0, 0, 0, 0);
   let v = r.createBuffer(),
-    y = _.vertices.length / 11;
+    y = _.vertices.length / 11,
+    haloStart = _.haloStart;
   (r.bindBuffer(r.ARRAY_BUFFER, v),
     r.bufferData(r.ARRAY_BUFFER, _.vertices, r.STATIC_DRAW),
     (_.vertices = null));
@@ -498,6 +595,23 @@ precision highp float;
         b = e.width / e.height,
         x = Math.max(m, Math.min(1.68, f * b));
       (r.viewport(0, 0, e.width, e.height), r.clear(r.DEPTH_BUFFER_BIT));
+      const lensX = 2 / x;
+      const lensY = (b * 2) / x;
+      const shift = b < 1 ? 0.24 : 0.01 + Math.max(0, 1 - i / 1.5) * 0.14;
+      // The logo turns to face the camera, leans back when the camera looks
+      // down on it, and rocks a little so its depth shows.
+      const { x: fx, y: fy, z: fz, size } = brandFloat;
+      const bob = brandFloatBob(i);
+      // Face the camera square on, so the mark always stands upright on
+      // screen, with a slight sway about its upright to show its depth.
+      const sway = Math.sin(i * 1.3) * 0.14;
+      const [cw, sw] = [Math.cos(sway), Math.sin(sway)];
+      const back = [-g[0], -g[1], -g[2]];
+      const logoX = [0, 1, 2].map((k) => _[k] * cw + back[k] * sw);
+      const towards = [0, 1, 2].map((k) => back[k] * cw - _[k] * sw);
+      // Columns: the logo's x, y and z axes in the world.
+      const turn = [...logoX, ...v, ...towards];
+      const floatOffset = [0, bob, 0];
       for (let { handle: e, uniforms: t } of [d, p]) {
         (r.useProgram(e),
           r.uniform3fv(t.eye, h),
@@ -508,9 +622,11 @@ precision highp float;
         let n = Math.max(0, 1 - i / 1.5) * 0.14;
         (r.uniform1f(t.offsetY, b < 1 ? 0.24 : 0.01 + n),
           r.uniform1f(t.progress, i),
-          r.uniform1f(t.night, night));
+          r.uniform1f(t.night, night),
+          r.uniform3fv(t.floatOffset, floatOffset),
+          r.uniformMatrix3fv(t.floatTurn, !1, turn));
         r.bindVertexArray(sceneVao);
-        r.drawArrays(r.TRIANGLES, 0, e === d.handle ? y : 3);
+        r.drawArrays(r.TRIANGLES, 0, e === d.handle ? haloStart : 3);
         if (e === d.handle) {
           for (const { vao, indexCount, instanceCount } of cars) {
             r.bindVertexArray(vao);
@@ -524,6 +640,30 @@ precision highp float;
           }
         }
       }
+      // The logo's night halo, after the sky so the sky cannot cover it.
+      if (night > 0.001 && y > haloStart) {
+        r.useProgram(d.handle);
+        r.bindVertexArray(sceneVao);
+        r.enable(r.BLEND);
+        r.blendFunc(r.ONE, r.ONE);
+        r.depthMask(false);
+        r.drawArrays(r.TRIANGLES, haloStart, y - haloStart);
+        r.depthMask(true);
+        r.disable(r.BLEND);
+      }
+      // Where the logo is on screen, as fractions of the canvas.
+      const center = [fx - a, fy + bob - o, fz - s];
+      const depth = center[0] * g[0] + center[1] * g[1] + center[2] * g[2];
+      if (depth < 1) return null;
+      const across = center[0] * _[0] + center[1] * _[1] + center[2] * _[2];
+      const above = center[0] * v[0] + center[1] * v[1] + center[2] * v[2];
+      return {
+        x: (1 + (across * lensX) / depth) / 2,
+        y: (1 - ((above * lensY) / depth + shift)) / 2,
+        // The ndc range is 2 wide, so half of size * lens / depth.
+        width: (size * 0.5 * lensX) / depth,
+        height: (size * 0.5 * lensY) / depth,
+      };
     }
   );
 }

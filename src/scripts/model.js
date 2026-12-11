@@ -1,5 +1,6 @@
 import { addCampusLighting, addMainFacadeLighting } from "./campus-lighting.js";
 import { addGate } from "./gate.js";
+import { addBrandFloat, addBrandHalo } from "./brand-float.js";
 import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
 
 (function () {
@@ -54,7 +55,7 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
       let t = (e + 1) % 4;
       d(p[e], p[t], m[t], m[e], o, [0.9, 1, 0.74, 0.78][e], s);
     }
-    (d(...m, o, 1.04, s), t > 1 && d(...p, o, 0.58));
+    (d(...m, o, 1.04, s), t > 1 && d(...p, o, 0.58, s === 23 ? 23 : 0));
   }
   function p(e, t, n, r, i, a = 0.02, o = 2) {
     d(
@@ -228,7 +229,7 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
       (u([e - n / 2 - 0.5, 14.65, r + 0.7], s),
         u([e, 15.65, r + 0.7], s),
         u([e + n / 2 + 0.5, 14.65, r + 0.7], s),
-        m(e, 14.69, r + 0.74, 1.06, 0.78, o, 16),
+        m(e, 14.71, r + 0.74, 1.5, 0.75, 0xffffff, 16),
         f(e, 15.56, r + 0.34, 0.045, 4.45, 0.045, l));
       for (let t of [-1, 1])
         (m(e + t * 2.67, 1.11, 11.35, 0.71, 0.79, t < 0 ? 0x99312a : 5536100),
@@ -274,6 +275,7 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
   }
   addGate(f, m, d, p, u);
   addCampusLighting(f);
+  addBrandFloat(u);
   for (let e of [-25, -11, 3])
     (f(e, 0.08, -45, 3, 0.44, 0.45, 8865842),
       f(e, 0.49, -45.21, 3, 0.4, 0.1, 0xad5b37));
@@ -415,6 +417,70 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
   for (let e of [-31, 9])
     for (let t = 0; t < 4; t++)
       (f(e, 0, -42 + t * 8, 2, 0.47, 2, o), C(e, -42 + t * 8, 4.7 + r() * 1.2));
+  // Houses in the villages round the campus: flat-roofed, one to three
+  // storeys, plastered in local earth tones, with a parapet, a stair room and
+  // a water tank on the roof, and windows on every side that light at night.
+  const townWalls = [
+    0xd8c3a1, 0xcdae86, 0xe0d2bc, 0xc79c80, 0xbdb4a4, 0xd3b996,
+  ];
+  let townSeed = 91;
+  const townRandom = () =>
+    (townSeed = (Math.imul(1664525, townSeed) + 0x3c6ef35f) >>> 0) / 4294967296;
+  function addTownHouse(x, z, floors, wall) {
+    const width = 6 + townRandom() * 5;
+    const depth = 6 + townRandom() * 4;
+    const storey = 3.1;
+    const height = floors * storey + 0.3;
+    const trim = wall - 0x141414;
+    f(x, 0, z, width, height, depth, wall);
+    // Parapet round the flat roof.
+    f(x, height, z + depth / 2 - 0.1, width, 0.7, 0.2, trim);
+    f(x, height, z - depth / 2 + 0.1, width, 0.7, 0.2, trim);
+    f(x + width / 2 - 0.1, height, z, 0.2, 0.7, depth - 0.4, trim);
+    f(x - width / 2 + 0.1, height, z, 0.2, 0.7, depth - 0.4, trim);
+    let roof = height;
+    const roomX = x + (townRandom() - 0.5) * (width - 3);
+    const roomZ = z + (townRandom() - 0.5) * (depth - 3);
+    if (townRandom() < 0.65) {
+      f(roomX, height, roomZ, 2.3, 2.5, 2.3, wall);
+      roof = height + 2.5;
+    }
+    if (townRandom() < 0.75) f(roomX, roof, roomZ, 1.1, 1.2, 1.1, 0x2b2e31);
+    // The sides run round the house the same way f() builds them.
+    const corners = [
+      [x - width / 2, z + depth / 2],
+      [x + width / 2, z + depth / 2],
+      [x + width / 2, z - depth / 2],
+      [x - width / 2, z - depth / 2],
+    ];
+    for (let side = 0; side < 4; side++) {
+      const [ax, az] = corners[side];
+      const [bx, bz] = corners[(side + 1) % 4];
+      const length = Math.hypot(bx - ax, bz - az);
+      const [dx, dz] = [(bx - ax) / length, (bz - az) / length];
+      // Outward is to the left of the direction of travel.
+      const [ox, oz] = [-dz * 0.05, dx * 0.05];
+      const count = Math.max(1, Math.floor(length / 3.3));
+      for (let floor = 0; floor < floors; floor++) {
+        const y = floor * storey + 1.05;
+        for (let k = 0; k < count; k++) {
+          if (townRandom() < 0.2) continue;
+          const mid = (k + 0.5) * (length / count);
+          const [cx, cz] = [ax + dx * mid + ox, az + dz * mid + oz];
+          const [hx, hz] = [dx * 0.55, dz * 0.55];
+          d(
+            [cx - hx, y, cz - hz],
+            [cx + hx, y, cz + hz],
+            [cx + hx, y + 1.35, cz + hz],
+            [cx - hx, y + 1.35, cz - hz],
+            c,
+            1,
+            13,
+          );
+        }
+      }
+    }
+  }
   for (let e = 0; e < 1450; e++) {
     let e = r() * 6.28,
       t = 100 + r() ** 1.4 * 630,
@@ -426,21 +492,16 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
       (Math.abs(n) < 76 && s > 62 && s < 97)
     )) {
       if (r() > 0.83) {
-        let e = 3 + r() * 7;
-        (f(n, 0, s, 7, e, 8, i([a, o, 0xffd6aa])),
-          f(n + 2, e, s - 1, 2, 2, 2, a));
-        for (let t of [-2, 2]) m(n + t, e - 2, s + 4.04, 1, 1.2, c);
-      } else
-        t < 230
-          ? C(n, s, 4 + r() * 6)
-          : S(
-              n,
-              2.4 + r() * 2,
-              s,
-              3 + r() * 6,
-              2.8 + r() * 3,
-              Math.floor(r() * 4),
-            );
+        const pick = r();
+        const floors = pick < 0.45 ? 1 : pick < 0.85 ? 2 : 3;
+        addTownHouse(n, s, floors, i(townWalls));
+      } else {
+        // Every tree round the campus is the same realistic tree. Like the
+        // sprites it replaces, it takes four random draws, so the rest of the
+        // scene keeps its layout.
+        const size = 4 + r() * 6;
+        C(n, s, t < 230 ? size : size * 0.85);
+      }
     }
   }
   for (let e = 0; e < 13; e++) {
@@ -474,13 +535,15 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
         : n
           ? -39 + Math.floor((e - 9) / 8) * 1.62 + r() * 0.31
           : 18 + r() * 2;
+    // Kind 23 marks the morning assembly, which the renderer hides at night.
+    const k = n ? 23 : 0;
     for (let e of [-1, 1])
-      f(a + e * 0.105, 0.12, l + e * 0.06, 0.14, 0.75, 0.18, c);
-    f(a, 0.84, l, 0.39, 0.59, 0.24, t ? (e % 2 ? s : 2251948) : o);
+      f(a + e * 0.105, 0.12, l + e * 0.06, 0.14, 0.75, 0.18, c, k);
+    f(a, 0.84, l, 0.39, 0.59, 0.24, t ? (e % 2 ? s : 2251948) : o, k);
     for (let e of [-1, 1])
-      f(a + e * 0.236, 0.82, l, 0.085, 0.53, 0.11, 0xa46745);
-    (f(a, 1.43, l, 0.23, 0.27, 0.21, 9920059),
-      f(a, 1.63, l, 0.25, 0.11, 0.24, 3944498));
+      f(a + e * 0.236, 0.82, l, 0.085, 0.53, 0.11, 0xa46745, k);
+    (f(a, 1.43, l, 0.23, 0.27, 0.21, 9920059, k),
+      f(a, 1.63, l, 0.25, 0.11, 0.24, 3944498, k));
   }
   for (let [e, t] of [
     [-58, 25],
@@ -511,6 +574,10 @@ import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
         u([t + 0.18, n, i - 0.18], 3295577, 1, 9, 0, e),
         u([t + 0.78 * r, n + 0.22, i + 0.32 * r], 3295577, 1, 9, 1, e));
   }
+  // The logo's halo goes last: it is drawn on its own, with additive blending.
+  const haloStart = t / 11;
+  addBrandHalo(u);
   let E = e.slice(0, t);
-  (postMessage({ vertices: E, staticCount: w, cars }, [E.buffer]), close());
+  (postMessage({ vertices: E, staticCount: w, cars, haloStart }, [E.buffer]),
+    close());
 })();

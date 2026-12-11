@@ -1,9 +1,13 @@
 const highwayStart = -1152;
 const highwayEnd = 1152;
 const shoulderEdge = 11.6;
-export const medianLampStart = -347;
+// Median and roadside lamps run the whole length of the highway.
+export const medianLampStart = -1140;
 export const medianLampSpacing = 36;
-export const medianLampCount = 19;
+export const medianLampCount = 64;
+export const edgeLampStart = -1146;
+export const edgeLampSpacing = 30;
+export const edgeLampCount = 77;
 const tramOffset = 16;
 const vehicleStyle = 8;
 
@@ -56,14 +60,15 @@ export function addHighway(strip, box) {
       box(x, 8.46, middle + side * 2, 0.39, 0.078, 0.59, 0xffe9ba, 18);
     }
   }
-  for (let x = -560; x <= 400; x += 8) {
+  for (let x = highwayStart; x <= highwayEnd; x += 8) {
     for (const side of [-1, 1]) {
       box(x, 0.054, roadCenter(x) + side * 1.48, 0.15, 0.035, 0.12, amber, 20);
     }
   }
 
   for (const side of [-1, 1]) {
-    for (let x = -475 + side * 6; x <= 350; x += 30) {
+    for (let index = 0; index < edgeLampCount; index++) {
+      const x = edgeLampStart + side * 6 + index * edgeLampSpacing;
       const edge = roadCenter(x) + side * shoulderEdge;
       box(x, 0, edge, 0.58, 0.27, 0.58, 0x9c9f95);
       box(x, 0.25, edge, 0.14, 7.35, 0.14, steel);

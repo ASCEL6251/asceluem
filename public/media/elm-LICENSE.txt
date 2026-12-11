@@ -1,0 +1,9 @@
+Jacaranda Tree by Poly Haven
+https://polyhaven.com/a/jacaranda_tree
+
+elm.webp holds impostor views of this model: four rotations seen from the
+side, from 45 degrees and from above, rendered at 1k texture resolution and
+fitted to the Asceluem tree billboards.
+
+CC0 1.0 Universal Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/

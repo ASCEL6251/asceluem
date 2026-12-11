@@ -12,12 +12,12 @@ import "../styles/tour.css";
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <meta name="theme-color" content="#131e21" />
-    <title>Asceluem | UEM Jaipur campus tour</title>
+    <title>Ascelstack | UEM Jaipur campus tour</title>
     <meta
       name="description"
       content="Scroll through an animated 3D tour of the University of Engineering &amp; Management in Jaipur, Rajasthan, and watch the campus film by Arijit Officials."
     />
-    <link rel="icon" href="book.svg" />
+    <link rel="icon" href="ascelstack.svg" />
     <link
       rel="preload"
       href="serif.woff2"
@@ -38,11 +38,42 @@ import "../styles/tour.css";
     <main>
       <div id="backdrop" aria-hidden="true"></div>
       <canvas id="scene" aria-hidden="true"></canvas>
+      <a
+        id="logo-link"
+        href="https://ascelstack.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="Ascelstack logo, opens ascelstack.com"
+        hidden
+      >
+        <span>ascelstack.com ↗</span>
+      </a>
       <header>
-        <button class="brand" id="home" aria-label="Asceluem, return to start">
-          <img src="book.svg" alt="" />
-          Asceluem
-        </button>
+        <nav class="brand" aria-label="Partners">
+          <a
+            class="brand-link"
+            href="https://ascelstack.com"
+            target="_blank"
+            rel="noopener"
+            aria-label="Ascelstack"
+          >
+            <img src="media/ascelstack-mark-light.svg" alt="" />
+            <span>Ascelstack</span>
+          </a>
+          <span class="brand-divider" aria-hidden="true"></span>
+          <a
+            class="brand-link uem"
+            href="https://uem.edu.in/uem-jaipur/"
+            target="_blank"
+            rel="noopener"
+            aria-label="UEM Jaipur"
+          >
+            <span class="uem-badge">
+              <img src="media/uem-emblem.png" alt="" />
+            </span>
+            <span class="uem-name">UEM Jaipur</span>
+          </a>
+        </nav>
         <button
           id="campus-light"
           type="button"

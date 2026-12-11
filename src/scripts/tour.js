@@ -30,6 +30,7 @@ const chapters = [
 ];
 
 const canvas = document.querySelector("#scene");
+const logoLink = document.querySelector("#logo-link");
 const lightToggle = document.querySelector("#campus-light");
 const backdrop = document.querySelector("#backdrop");
 const scrollSpace = document.querySelector("#distance");
@@ -149,6 +150,28 @@ for (const dialog of [menu, cinema]) {
   };
 }
 
+// Keeps the AscelStack link over the floating logo wherever it is on screen.
+function placeLogoLink(spot) {
+  const { clientWidth, clientHeight } = canvas;
+  const onScreen =
+    spot &&
+    spot.x > -0.05 &&
+    spot.x < 1.05 &&
+    spot.y > -0.05 &&
+    spot.y < 1.05 &&
+    spot.width * clientWidth > 12;
+  logoLink.hidden = !onScreen;
+  if (!onScreen) return;
+  const width = Math.max(44, spot.width * clientWidth);
+  const height = Math.max(44, spot.height * clientHeight);
+  Object.assign(logoLink.style, {
+    left: `${spot.x * clientWidth - width / 2}px`,
+    top: `${spot.y * clientHeight - height / 2}px`,
+    width: `${width}px`,
+    height: `${height}px`,
+  });
+}
+
 async function loadFlight() {
   try {
     const { startFlight } = await import("./flight.js");
@@ -254,13 +277,15 @@ function render(time) {
   const chapter = Math.min(chapters.length - 1, Math.floor(position));
   const progress = position - chapter;
   if (drawFlight) {
-    drawFlight(
+    const logoSpot = drawFlight(
       reducedMotion.matches ? chapterPosition(chapter) : position,
       night,
     );
+    placeLogoLink(logoSpot);
     canvas.style.visibility = "visible";
     backdrop.hidden = true;
   } else {
+    logoLink.hidden = true;
     backdrop.hidden = false;
     drawStills(chapter, progress);
   }
@@ -311,8 +336,7 @@ function render(time) {
   replay.hidden = !finished;
 }
 
-document.querySelector("#home").onclick = replay.onclick = () =>
-  jumpToChapter(0, 0);
+replay.onclick = () => jumpToChapter(0, 0);
 menuToggle.onclick = () => {
   showDialog(menu);
   menuToggle.setAttribute("aria-expanded", "true");
