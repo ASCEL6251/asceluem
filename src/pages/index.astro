@@ -1,0 +1,103 @@
+---
+import TourDialogs from "../components/TourDialogs.astro";
+import "../styles/tour.css";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#131e21" />
+    <title>Asceluem | UEM Jaipur campus tour</title>
+    <meta
+      name="description"
+      content="Scroll through an animated 3D tour of the University of Engineering &amp; Management in Jaipur, Rajasthan, and watch the campus film by Arijit Officials."
+    />
+    <link rel="icon" href="book.svg" />
+    <link
+      rel="preload"
+      href="serif.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+  </head>
+  <body>
+    <div id="distance" aria-hidden="true"></div>
+    <main>
+      <div id="backdrop" aria-hidden="true"></div>
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <header>
+        <button class="brand" id="home" aria-label="Asceluem, return to start">
+          <img src="book.svg" alt="" />
+          Asceluem
+        </button>
+        <button id="watch" class="pill" aria-haspopup="dialog">
+          <svg viewBox="0 0 14 16" aria-hidden="true">
+            <path fill="currentColor" d="M2 1L13 8 2 15Z"></path>
+          </svg>{" "}
+          Watch film
+        </button>
+        <button id="open" aria-label="Menu" aria-haspopup="dialog">
+          <span>Menu</span>
+          <i></i>
+        </button>
+      </header>
+      <section id="copy" data-part="0" aria-live="polite" aria-atomic="true">
+        <div class="location">
+          <svg
+            width="18"
+            height="21"
+            viewBox="0 0 18 21"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path d="M9 19S2.4 12 2.4 8a6.6 6.6 0 0 1 13.2 0C15.6 12 9 19 9 19Z"></path>
+            <circle cx="9" cy="8" r="2.4"></circle>
+          </svg>
+          <span>Rajasthan, India</span>
+        </div>
+        <h1>
+          UEM <em>Jaipur</em>
+        </h1>
+        <p>University of Engineering &amp; Management</p>
+      </section>
+      <footer>
+        <nav aria-label="Tour chapters"></nav>
+        <div id="hint">
+          <i></i>Scroll to explore
+        </div>
+        <button hidden id="replay" class="pill">
+          Replay tour
+        </button>
+      </footer>
+      <noscript>
+        <style>
+          #distance,
+          header button:not(.brand),
+          footer {
+            display: none;
+          }
+        </style>
+        <a href="media/film.mp4">Watch the campus film</a>
+      </noscript>
+    </main>
+    <TourDialogs />
+    <script>
+      import "../scripts/tour.js";
+    </script>
+  </body>
+</html>

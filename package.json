@@ -1,0 +1,25 @@
+{
+  "name": "asceluem",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "format": "prettier --write src",
+    "format:check": "prettier --check src",
+    "preview:worker": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "astro": "7.5.0"
+  },
+  "devDependencies": {
+    "prettier": "3.10.2",
+    "prettier-plugin-astro": "1.1.2",
+    "wrangler": "4.173.1"
+  }
+}
