@@ -1,6 +1,19 @@
+import {
+  campusLamp,
+  mainFacadeLights,
+  sportsLights,
+} from "./campus-lighting.js";
+import {
+  medianLampStart,
+  medianLampSpacing,
+  medianLampCount,
+} from "./highway.js";
+import { gateX, gateZ } from "./gate.js";
+import { loadCarMeshes, uploadCarMeshes } from "./traffic-models.js";
+
 var e = [
-  [-34, 31, 98, -7, 12, 0, 0.7, 1.13],
-  [-15, 28, 92, -5, 12, 2, 0.71, 1.13],
+  [-36, 27, 94, -17, 9, 9, 0.7, 1.13],
+  [-43, 10, 53, gateX, 5.4, gateZ - 3, 0.64, 0.84],
   [-3, 15.8, 36, 0, 11, 13, 0.66, 1.04],
   [1, 18.5, 47, 0, 9.6, 13, 0.72, 0.99],
   [-6, 36, 21, -7, 6, -14, 0.84, 1.08],
@@ -35,6 +48,7 @@ var n = (e) => {
   i = `
 in vec3 position, color, style;
 in vec2 leafOffset;
+in vec4 traffic;
 uniform vec3 eye, right, up, ahead;
 uniform vec2 lens;
 uniform float offsetY, progress;
@@ -58,10 +72,23 @@ void main(){
     vec3 above=cross(facing,across);
     point+=across*leafOffset.x+above*leafOffset.y;
   }
-  if(style.x==8.){
-    float center=roadCenter(point.x);
-    point.x+=progress*(point.z<center?42.:-39.);
-    point.z+=roadCenter(point.x)-center;
+  bool importedCar=traffic.w>0.;
+  if(style.x==8. || importedCar){
+    float direction=importedCar?traffic.z:leafOffset.x;
+    float anchor=importedCar?traffic.x:style.y;
+    float speed=importedCar?traffic.w:leafOffset.y;
+    float centerX=anchor+direction*progress*speed;
+    float centerZ=roadCenter(centerX);
+    float slope=(roadCenter(centerX+1.)-roadCenter(centerX-1.))*.5;
+    vec2 tangent=normalize(vec2(1.,slope));
+    float laneZ=position.z;
+    if(importedCar){
+      point=position*.001;
+      laneZ=traffic.y+point.z*direction;
+      coord.x=8.;
+    }
+    point.xz=vec2(centerX,centerZ)+tangent*point.x*direction+
+      vec2(-tangent.y,tangent.x)*laneZ;
   }
   if(style.x==9.){
     point.x-=progress*27.;
@@ -96,10 +123,69 @@ vec4 sampleElm(vec2 uv){
 in vec3 base, point, coord, shadowUV;
 ${a}
 uniform sampler2D brush, atlas, foliage;
+uniform float night;
 uniform highp sampler2DShadow shadows;
 uniform vec3 eye;
 out vec4 pixel;
 ${r}
+float pool(vec3 origin, vec2 footprint){
+  vec3 delta=point-origin;
+  return exp(-dot(delta.xz/footprint,delta.xz/footprint)-abs(delta.y)*.18);
+}
+float pathLights(float first, float last, float spacing, float z){
+  float x=clamp(first+round((point.x-first)/spacing)*spacing,first,last);
+  return pool(vec3(x,0.,z-.7),vec2(5.5,4.8));
+}
+vec3 sportsFlood(float cx, float cz, float extentX, float extentZ, vec2 footprint, float strength){
+  vec2 local=point.xz-vec2(cx,cz);
+  vec2 corner=mix(vec2(-1.),vec2(1.),step(vec2(0.),local));
+  vec2 landing=vec2(cx,cz)+corner*vec2(extentX,extentZ)*.52;
+  float field=pool(vec3(landing.x,0.,landing.y),footprint);
+  return vec3(.68,.85,1.)*field*strength;
+}
+vec3 campusLights(){
+  vec3 light=vec3(0.);
+  for(int side=-1; side<=1; side+=2){
+    float x=-475.+float(side)*6.;
+    x+=clamp(floor((point.x-x)/30.+.5),0.,27.)*30.;
+    float z=roadCenter(x)+float(side)*9.77;
+    light+=vec3(.70,.49,.27)*pool(vec3(x,0.,z),vec2(9.,7.));
+    light+=vec3(1.04,.69,.35)*pool(vec3(${gateX}.+float(side)*5.95,1.4,${gateZ}.+.74),vec2(2.85,3.4));
+  }
+  if(point.z>${mainFacadeLights.z - 0.35} && abs(point.x)<43. && point.z<77.){
+    float reach=point.z-${mainFacadeLights.z};
+    float spread=6.1+max(reach,0.)*.25;
+    float distanceFactor=(reach-19.)/26.;
+    float sweep=exp(-distanceFactor*distanceFactor)*smoothstep(-.35,2.8,reach);
+    float left=(point.x+${mainFacadeLights.offset})/spread;
+    float right=(point.x-${mainFacadeLights.offset})/spread;
+    float beams=(exp(-left*left)+exp(-right*right))*sweep;
+    light+=vec3(1.04,.94,.78)*beams/(1.+.25*beams)*exp(-max(point.y,0.)*.27);
+  }
+  if(abs(point.x)<49. && abs(point.z)<11. && point.y>14.){
+    float rim=exp(-abs(abs(point.z)-9.55)*1.5-abs(point.y-17.38)*1.5);
+    light+=vec3(.46,.31,.14)*rim;
+  }
+  float medianX=${medianLampStart}.+clamp(round((point.x-(${medianLampStart}.))/${medianLampSpacing}.),0.,${medianLampCount - 1}.)*${medianLampSpacing}.;
+  light+=vec3(.63,.58,.45)*pool(vec3(medianX,0.,roadCenter(medianX)),vec2(10.,7.7));
+  if(abs(point.x-(${gateX}.))<16. && abs(point.z-${gateZ}.)<15.){
+    light+=vec3(.67,.45,.25)*pool(vec3(${gateX}.,2.2,${gateZ}.+.4),vec2(5.8,2.55));
+    light+=vec3(.31,.24,.14)*pool(vec3(${gateX}.,0.,${gateZ}.+4.2),vec2(6.2,4.1));
+  }
+  ${Object.values(campusLamp)
+    .map(
+      ({ start, end, spacing, z }) =>
+        `light+=vec3(.63,.48,.31)*pathLights(${start}.,${end}.,${spacing}.,${z}.);`,
+    )
+    .join("\n")}
+  float facadeX=clamp(round(point.x/12.),-3.,3.)*12.;
+  light+=vec3(.35,.48,.71)*pool(vec3(facadeX,5.,12.6),vec2(6.5,4.));
+  if(point.z < -59. && point.z > -170. && point.x > -12. && point.x < 121.){
+    light+=sportsFlood(${sportsLights.court.x}.,${sportsLights.court.z}.,${sportsLights.court.xOffset}.,${sportsLights.court.zOffset}.,vec2(13.,10.),1.12);
+    light+=sportsFlood(${sportsLights.field.x}.,${sportsLights.field.z}.,${sportsLights.field.xOffset},${sportsLights.field.zOffset}.,vec2(14.,20.),.86);
+  }
+  return light;
+}
 void main(){
   int kind=int(coord.x+.5);
   vec3 c=base;
@@ -150,7 +236,8 @@ void main(){
     c*=.95+grain*.23-joint*.17;
   }else if(kind==15){
     float wear=texture(brush,point.xz*.09).r-.5;
-    float wheel=smoothstep(.09,1.85,abs(mod((point.z-roadCenter(point.x)),4.85)-2.425));
+    float laneDistance=abs(abs(point.z-roadCenter(point.x))-5.2);
+    float wheel=smoothstep(.09,1.55,abs(laneDistance-.88));
     c*=1.+grain*.14+wear*.35+wheel*.11;
   }else if(kind==16)c=texture(atlas,vec2(coord.y, .225+coord.z*.025)).rgb;
   else c*=1.+grain*.055;
@@ -167,7 +254,25 @@ void main(){
   }
   float dist=distance(point,eye);
   float mist=1.-exp(-dist*.00018-max(dist-215.,0.)*.00157);
-  vec3 haze=vec3(.695,.774,.815);
+  vec3 haze=mix(vec3(.695,.774,.815),vec3(.065,.099,.167),night);
+  if(night>0.){
+    vec3 dark=c*(vec3(.16,.22,.36)+campusLights());
+    if(kind==4 || kind==5){
+      float letters=smoothstep(.35,.83,max(c.r,max(c.g,c.b)));
+      vec3 glow=vec3(.73,.87,1.);
+      dark=mix(c*.27,glow,letters);
+    }
+    if(kind==19)dark=vec3(1.,.93,.74);
+    if(kind==20)dark=max(dark,vec3(.67,.46,.18));
+    if(kind==21)dark=vec3(.79,.9,1.);
+    if(kind==22)dark=vec3(1.,.82,.60);
+    if(kind==18)dark=vec3(1.,.86,.62);
+    if(kind==13){
+      float windowOn=step(.64,fract(sin(dot(floor(point.xz*.43)+floor(point.y/3.45),vec2(12.99,78.23)))*43758.54));
+      dark+=windowOn*vec3(.43,.27,.12)*smoothstep(.03,.2,coord.z);
+    }
+    c=mix(c,dark,night);
+  }
   pixel=vec4(mix(c,haze,mist),1.);
 }`,
   s = `
@@ -183,10 +288,14 @@ void main(){
   c = `
 in vec3 ray;
 uniform sampler2D panorama;
+uniform float night;
 out vec4 pixel;
 void main(){
   vec3 r=normalize(ray);
-  pixel=texture(panorama,vec2(.53+atan(r.x,-r.z)*.38,clamp(1.-r.y*1.36,.002,.998)));
+  vec3 sky=texture(panorama,vec2(.53+atan(r.x,-r.z)*.38,clamp(1.-r.y*1.36,.002,.998))).rgb;
+  vec3 midnight=mix(vec3(.046,.082,.146),vec3(.012,.025,.057),smoothstep(-.05,.8,r.y));
+  pixel=vec4(mix(sky,midnight+sky*.045,night),1.);
+
 }`;
 function l() {
   let e = document.createElement(`canvas`);
@@ -197,7 +306,7 @@ function l() {
   }
   ((t.textAlign = `center`),
     (t.textBaseline = `middle`),
-    n(0, 0, 1024, 128, `#b63739`),
+    n(0, 0, 1024, 128, `#173052`),
     (t.font = `bold 88px Arial`),
     (t.fillStyle = `white`),
     t.fillText(`UNIVERSITY OF ENGINEERING & MANAGEMENT (UEM)`, 512, 70, 986),
@@ -263,7 +372,7 @@ precision highp float;
       (r.attachShader(n, e), r.deleteShader(e));
     }
     return (
-      [`position`, `color`, `style`, `leafOffset`].forEach((e, t) =>
+      [`position`, `color`, `style`, `leafOffset`, `traffic`].forEach((e, t) =>
         r.bindAttribLocation(n, t, e),
       ),
       r.linkProgram(n),
@@ -310,8 +419,9 @@ precision highp float;
     let n = new Image();
     ((n.src = `media/` + e), await n.decode(), h(t, n));
   }
-  let [_] = await Promise.all([
+  let [_, carMeshes] = await Promise.all([
     m,
+    loadCarMeshes(),
     g(`brush.png`, 0),
     g(`sky.webp`, 1),
     g(`foliage.webp`, 4),
@@ -333,9 +443,13 @@ precision highp float;
       `lens`,
       `offsetY`,
       `progress`,
+      `night`,
     ])
       t[n] = r.getUniformLocation(e, n);
   }
+  const sceneVao = r.createVertexArray();
+  r.bindVertexArray(sceneVao);
+  r.vertexAttrib4f(4, 0, 0, 0, 0);
   let v = r.createBuffer(),
     y = _.vertices.length / 11;
   (r.bindBuffer(r.ARRAY_BUFFER, v),
@@ -344,6 +458,8 @@ precision highp float;
   for (let e = 0; e < 4; e++)
     (r.enableVertexAttribArray(e),
       r.vertexAttribPointer(e, e === 3 ? 2 : 3, r.FLOAT, !1, 44, e * 12));
+  const cars = uploadCarMeshes(r, carMeshes, _.cars);
+  r.bindVertexArray(sceneVao);
   let b = h(3),
     x = 2048;
   (r.texStorage2D(r.TEXTURE_2D, 1, r.DEPTH_COMPONENT24, x, x),
@@ -373,7 +489,7 @@ precision highp float;
     r.disable(r.POLYGON_OFFSET_FILL),
     r.bindFramebuffer(r.FRAMEBUFFER, null),
     r.deleteFramebuffer(S),
-    function (i) {
+    function (i, night = 0) {
       let [a, o, s, c, l, u, f, m] = t(i),
         h = [a, o, s],
         g = n([c - a, l - o, u - s]),
@@ -392,7 +508,21 @@ precision highp float;
         let n = Math.max(0, 1 - i / 1.5) * 0.14;
         (r.uniform1f(t.offsetY, b < 1 ? 0.24 : 0.01 + n),
           r.uniform1f(t.progress, i),
-          r.drawArrays(r.TRIANGLES, 0, e === d.handle ? y : 3));
+          r.uniform1f(t.night, night));
+        r.bindVertexArray(sceneVao);
+        r.drawArrays(r.TRIANGLES, 0, e === d.handle ? y : 3);
+        if (e === d.handle) {
+          for (const { vao, indexCount, instanceCount } of cars) {
+            r.bindVertexArray(vao);
+            r.drawElementsInstanced(
+              r.TRIANGLES,
+              indexCount,
+              r.UNSIGNED_SHORT,
+              0,
+              instanceCount,
+            );
+          }
+        }
       }
     }
   );

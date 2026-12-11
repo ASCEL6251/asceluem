@@ -1,5 +1,7 @@
+import { setupFilm } from "./film.js";
+
 const chapters = [
-  [`Overview`, `UEM`, `Jaipur`, `University of Engineering & Management`],
+  [`Entrance`, `UEM`, `Jaipur`, `University of Engineering & Management`],
   [`Main building`, `Main`, `building`, `Six columns frame the entrance.`],
   [
     `Courtyard`,
@@ -28,11 +30,12 @@ const chapters = [
 ];
 
 const canvas = document.querySelector("#scene");
+const lightToggle = document.querySelector("#campus-light");
 const backdrop = document.querySelector("#backdrop");
 const scrollSpace = document.querySelector("#distance");
 const menu = document.querySelector("#menu");
+const menuToggle = document.querySelector("#open");
 const cinema = document.querySelector("#cinema");
-const video = cinema.querySelector("video");
 const copy = document.querySelector("#copy");
 const location = copy.querySelector(".location");
 const heading = copy.querySelector("h1");
@@ -50,6 +53,13 @@ const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const portrait = matchMedia("(orientation: portrait)");
 
 const stills = [];
+const gateStill = new Image();
+gateStill.alt = "";
+gateStill.style.zIndex = 1;
+gateStill.hidden = true;
+backdrop.append(gateStill);
+let night = 0;
+let targetNight = 0;
 let scrollDistance;
 let targetPosition;
 let position;
@@ -68,7 +78,7 @@ function smoothstep(value) {
 }
 
 function chapterPosition(index) {
-  return index ? index + 0.5 : 0;
+  return index + 0.5;
 }
 
 function scheduleFrame() {
@@ -80,9 +90,9 @@ function syncScroll() {
   scheduleFrame();
 }
 
-function jumpToChapter(index) {
+function jumpToChapter(index, progress = chapterPosition(index)) {
   if (menu.open) menu.close();
-  scrollTo(0, (scrollDistance * chapterPosition(index)) / chapters.length);
+  scrollTo(0, (scrollDistance * progress) / chapters.length);
   syncScroll();
   position = targetPosition;
 }
@@ -90,7 +100,7 @@ function jumpToChapter(index) {
 const chapterControls = chapters.map(([label], index) => {
   const preview = new Image();
   preview.loading = "lazy";
-  preview.src = `media/view${index}.webp`;
+  preview.src = index ? `media/view${index}.webp` : "media/view-gate.webp";
   preview.alt = "";
 
   const tab = document.createElement("button");
@@ -117,9 +127,12 @@ function showDialog(dialog) {
 for (const dialog of [menu, cinema]) {
   dialog.querySelector(".close").onclick = () => dialog.close();
   dialog.onclose = () => {
+    if (dialog === menu && !menu.open) {
+      menuToggle.setAttribute("aria-expanded", "false");
+      if (!cinema.open) menuToggle.focus({ preventScroll: true });
+    }
     if (!menu.open && !cinema.open)
       document.documentElement.classList.remove("locked");
-    if (dialog === cinema) video.pause();
     scheduleFrame();
   };
   dialog.onclick = (event) => {
@@ -169,8 +182,16 @@ function resize() {
 
 function drawStills(chapter, progress) {
   const orientation = portrait.matches ? "portrait" : "view";
+  const prefix = targetNight ? `night-${orientation}` : orientation;
   const stillPosition = chapter + (reducedMotion.matches ? 0.5 : progress);
   const first = Math.max(0, Math.floor(stillPosition - 0.5));
+  gateStill.hidden = chapter !== 0 || stillPosition <= 0;
+  if (!gateStill.hidden) {
+    const gateSource = `media/${prefix}-gate.webp`;
+    if (gateStill.getAttribute("src") !== gateSource)
+      gateStill.src = gateSource;
+    gateStill.style.opacity = smoothstep(stillPosition / 0.48);
+  }
   for (let index = 0; index < chapters.length; index++) {
     if (index !== first && index !== first + 1) {
       if (stills[index]) stills[index].hidden = true;
@@ -179,12 +200,12 @@ function drawStills(chapter, progress) {
     if (!stills[index]) {
       const still = new Image();
       still.alt = "";
-      still.style.zIndex = index;
+      still.style.zIndex = index * 2;
       backdrop.append(still);
       stills[index] = still;
     }
     const still = stills[index];
-    const source = `media/${orientation}${index}.webp`;
+    const source = `media/${prefix}${index}.webp`;
     if (still.getAttribute("src") !== source) still.src = source;
     still.hidden = false;
     still.style.opacity =
@@ -218,10 +239,25 @@ function render(time) {
     position = targetPosition;
   }
 
+  const lightingChange = targetNight - night;
+  if (
+    drawFlight &&
+    !reducedMotion.matches &&
+    Math.abs(lightingChange) > 0.002
+  ) {
+    night += lightingChange * (1 - Math.exp(-elapsed / 125));
+    scheduleFrame();
+  } else {
+    night = targetNight;
+  }
+
   const chapter = Math.min(chapters.length - 1, Math.floor(position));
   const progress = position - chapter;
   if (drawFlight) {
-    drawFlight(reducedMotion.matches ? chapterPosition(chapter) : position);
+    drawFlight(
+      reducedMotion.matches ? chapterPosition(chapter) : position,
+      night,
+    );
     canvas.style.visibility = "visible";
     backdrop.hidden = true;
   } else {
@@ -276,13 +312,20 @@ function render(time) {
 }
 
 document.querySelector("#home").onclick = replay.onclick = () =>
-  jumpToChapter(0);
-document.querySelector("#open").onclick = () => showDialog(menu);
-document.querySelector("#watch").onclick = () => {
-  showDialog(cinema);
-  video.src ||= "media/film.mp4";
-  video.play().catch(() => {});
+  jumpToChapter(0, 0);
+menuToggle.onclick = () => {
+  showDialog(menu);
+  menuToggle.setAttribute("aria-expanded", "true");
 };
+lightToggle.onclick = () => {
+  targetNight = 1 - targetNight;
+  lightToggle.setAttribute("aria-pressed", String(Boolean(targetNight)));
+  document.querySelector('meta[name="theme-color"]').content = targetNight
+    ? "#0b1424"
+    : "#131e21";
+  scheduleFrame();
+};
+setupFilm(cinema, document.querySelector("#watch"), showDialog);
 
 canvas.addEventListener("webglcontextlost", (event) => {
   event.preventDefault();

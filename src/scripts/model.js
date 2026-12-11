@@ -1,3 +1,7 @@
+import { addCampusLighting, addMainFacadeLighting } from "./campus-lighting.js";
+import { addGate } from "./gate.js";
+import { addHighway, addHighwayTraffic, roadCenter } from "./highway.js";
+
 (function () {
   let e = /* @__PURE__ */ new Float32Array(1048576),
     t = 0,
@@ -233,6 +237,7 @@
     f(e, 16.4, 10, n + 2, 0.16, 4, 4824267, 3);
   }
   _(0, 0, 94, 17, 4, !0);
+  addMainFacadeLighting(f, d);
   for (let e of [-36, 0, 36]) v(e, e === 0);
   for (let e of [-28, -13, 13, 28]) {
     f(e, 0, 9.3, 4.1, 14.9, 2.2, a);
@@ -251,25 +256,13 @@
   for (let e of [-54, 53]) p(e, -86, 5, 233, 0xe1c69b, 0.08);
   for (let e of [-77, -131, -165]) p(0, e, 108, 5, 0xe3c69f, 0.09);
   (p(-3, -163, 4, 71, 0xe1c69b, 0.075), p(-38, 25, 9, 15, 0xd5bd99, 0.06));
-  function y(e) {
-    let t = Math.max(0, Math.min(1, (-e - 155) / 380));
-    return 54 - 63 * t * t * (3 - 2 * t);
-  }
   function b(e, t, n, r, i, a, o = 0) {
-    let s = y(e) + n,
-      c = y(t) + n,
+    let s = roadCenter(e) + n,
+      c = roadCenter(t) + n,
       l = r / 2;
     d([e, a, s + l], [t, a, c + l], [t, a, c - l], [e, a, s - l], i, 1, o);
   }
-  for (let e = -1152; e < 1152; e += 8) {
-    b(e, e + 8, 0, 34, 0xcead7b, -0.065, 2);
-    for (let t of [-1, 1]) {
-      (b(e, e + 8, t * 5.05, 8, 4737346, 0.025, 15),
-        b(e, e + 3, t * 5.05, 0.11, o, 0.05));
-      for (let n of [1.2, 8.93]) b(e, e + 8, t * n, 0.12, o, 0.051);
-    }
-    b(e, e + 8, 0, 2.05, 0xa59e7d, 0.085, 2);
-  }
+  addHighway(b, f);
   p(-5, 37, 183, 8.7, 0xd4b480, -0.03, 2);
   for (let [e, t] of [
     [-93, -44],
@@ -279,12 +272,8 @@
       f((e + t) / 2, 1.32, 30, t - e, 0.12, 0.49, 0xe4e4d8));
     for (let n = e; n < t; n += 5) f(n, 0, 30, 0.32, 1.38, 0.46, 0xacaaa0, 12);
   }
-  for (let e of [-44, -32]) f(e, 0, 30, 0.55, 5, 0.8, 3367813);
-  (f(-38, 4.8, 30, 13, 1.45, 1, s), m(-38, 4.84, 30.53, 12.6, 1.3, o, 4));
-  for (let e = 0; e < 9; e++) {
-    let t = -50 + e * 12;
-    (f(t, 0, 23, 0.1, 4, 0.1, l), f(t, 4, 22.73, 0.22, 0.13, 0.8, l));
-  }
+  addGate(f, m, d, p, u);
+  addCampusLighting(f);
   for (let e of [-25, -11, 3])
     (f(e, 0.08, -45, 3, 0.44, 0.45, 8865842),
       f(e, 0.49, -45.21, 3, 0.4, 0.1, 0xad5b37));
@@ -401,7 +390,7 @@
     x(
       e,
       0.35,
-      y(e),
+      roadCenter(e),
       0.68 + r() * 0.33,
       0.44,
       i([8077648, 9318470, 6708290, 7813197, 6187315]),
@@ -433,7 +422,7 @@
       s = t * Math.sin(e) - 72;
     if (!(
       (Math.abs(n) < 99 && s < 42 && s > -218) ||
-      Math.abs(s - y(n)) < 15 ||
+      (s > roadCenter(n) - 13 && s < roadCenter(n) + 19) ||
       (Math.abs(n) < 76 && s > 62 && s < 97)
     )) {
       if (r() > 0.83) {
@@ -512,18 +501,7 @@
     T = t;
   x(27.21, 1.96, -105, 0.15, 0.14, 0xff833a);
   for (let n = T + 6; n < t; n += 11) e[n] = 10;
-  for (let n = 0; n < 16; n++) {
-    let r = t,
-      a = (n - 8) * 39,
-      l = y(a) + (n % 2 ? -5.6 : 5.6),
-      u = i([o, o, s, 3303061, 0xe3b335]);
-    (f(a, 0.35, l, 4.3, 0.69, 1.8, u),
-      f(a, 1, l, 2.48, 0.55, 1.6, c),
-      f(a, 1.53, l, 2.4, 0.08, 1.6, u));
-    for (let e of [-1, 1]) f(a + e * 1.29, 0.08, l, 0.62, 0.52, 1.88, 2631992);
-    p(a + 0.5, l - 0.45, 5, 2.6, 5526618, 0.095);
-    for (let n = r + 6; n < t; n += 11) e[n] = 8;
-  }
+  const cars = addHighwayTraffic(u);
   for (let e = 0; e < 16; e++) {
     let t = (e % 2 ? 1 : -1) * e * 2.4 + 24,
       n = 34 + r() * 3,
@@ -534,5 +512,5 @@
         u([t + 0.78 * r, n + 0.22, i + 0.32 * r], 3295577, 1, 9, 1, e));
   }
   let E = e.slice(0, t);
-  (postMessage({ vertices: E, staticCount: w }, [E.buffer]), close());
+  (postMessage({ vertices: E, staticCount: w, cars }, [E.buffer]), close());
 })();

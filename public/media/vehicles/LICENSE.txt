@@ -1,0 +1,12 @@
+Quaternius Cars Pack (November 2018)
+https://quaternius.com/packs/cars.html
+https://quaternius.itch.io/lowpoly-cars
+
+NormalCar1, NormalCar2, SUV and SportsCar were converted from the original
+OBJ/MTL files and fitted to the Asceluem highway scene.
+
+CC0 1.0 Universal Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+To regenerate quaternius.bin, run scripts/prepare-traffic-models.py with the
+original archive (SHA-256 af8f45d6e2135cc53870e5d0882cc41ca329bd87b9923b4773d471f161d2bdc7).

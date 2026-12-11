@@ -1,7 +1,7 @@
 <dialog id="menu" aria-labelledby="menu-title">
   <div class="bar">
     <h2 id="menu-title">Campus tour</h2>
-    <button class="close" aria-label="Close menu"></button>
+    <button class="close" aria-label="Close menu" autofocus></button>
   </div>
   <nav aria-label="Choose a view"></nav>
   <a
@@ -14,17 +14,29 @@
   </a>
 </dialog>
 <dialog id="cinema" aria-labelledby="film-title">
-  <div class="bar">
-    <h2 id="film-title">UEM Jaipur</h2>
-    <button class="close" aria-label="Close film"></button>
+  <button class="close" aria-label="Close film" autofocus></button>
+  <div class="film-intro">
+    <h2 id="film-title">
+      UEM <em>Jaipur</em>
+    </h2>
+    <p>A film by Arijit Officials</p>
   </div>
-  <video
-    controls
-    playsinline
-    preload="none"
-    aria-label="Campus film with embedded English captions"
-  ></video>
-  <p>
-    A film by Arijit Officials <span>5 min 43 sec</span>
-  </p>
+  <div class="film-player" inert>
+    <div class="film-frame">
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        aria-label="Campus film with embedded English captions"
+      ></video>
+      <p class="film-status" role="status" hidden></p>
+      <button class="pill film-play" type="button" hidden>
+        Play film
+      </button>
+    </div>
+    <p class="film-credit">
+      <span>A film by Arijit Officials</span>
+      <span>5 min 43 sec</span>
+    </p>
+  </div>
 </dialog>
